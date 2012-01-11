@@ -1,0 +1,7 @@
+-this program uses the Graph Editing Framework (http://gef.tigris.org).
+ add the jar's to your classpath (0.9.6 requires j2sdk1.4!).
+
+-xmlrpc library is http://xml.apache.org/xmlrpc/. add the jar to your
+ classpath as well.
+
+compile all files and run with java cpne/App
